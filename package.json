@@ -1,0 +1,17 @@
+{
+  "name": "chenlong-blockly-primary",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check app.js && node --check server.js && node --check guangyang-scoring.js && node --check guangyang-map-config.js && node --check blockly-navigation-core.js && node --check simulation-clock.js && node --check real-car.js && node --check vision.js && node --check vision-pixel-core.js && node --check real-board.js && node --check lane-follow.js && node --check snapshot-store.js && node --check workspace-migration.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "node tools/browser-progress-test.cjs",
+    "test:hardware": "node tools/browser-real-car-test.cjs",
+    "test:perf": "node tools/browser-camera-perf-test.cjs"
+  },
+  "description": "本地编程、车辆仿真与实时计分；不生成比赛记录"
+}

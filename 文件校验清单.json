@@ -1,0 +1,247 @@
+[
+  {
+    "path": "本地化检查报告.md",
+    "bytes": 3844,
+    "sha256": "9818f4fda078a42b4a0ab7411888ba0d5967a9510758d455aa05400d4b551e27"
+  },
+  {
+    "path": "交付使用说明.md",
+    "bytes": 422,
+    "sha256": "c1005e668fd55b7847fd05bd0e4267ae135f540506dfecf5fdfe32a31581ea9a"
+  },
+  {
+    "path": "启动.bat",
+    "bytes": 233,
+    "sha256": "aebe51626d9548ba1b14590d3c84e906d882b9379aedddb6363da2efa9c9ac30"
+  },
+  {
+    "path": "任务进度检查报告.md",
+    "bytes": 3266,
+    "sha256": "1f20b129f9b53c7d652c08a775fe0d049b3cdcf2ac41baf2041c5860dade1121"
+  },
+  {
+    "path": "app.js",
+    "bytes": 333472,
+    "sha256": "ee942813f75382bcd74fdcdb6c53b4eed31c6140304e928923f523436b865fc4"
+  },
+  {
+    "path": "blockly-navigation-core.js",
+    "bytes": 23621,
+    "sha256": "f7ad968e17e365e87839b8ca33628f19cbfacd7a90e678b42487551349aca063"
+  },
+  {
+    "path": "debug-run.css",
+    "bytes": 2584,
+    "sha256": "f3bc30002f4e15132838978b1df70d2a1b01d164ee3e62cae1e7c8c33b396371"
+  },
+  {
+    "path": "favicon.svg",
+    "bytes": 741,
+    "sha256": "681e49f79bfe9f1b3c4b0093eaf959889132061bc069132edec87f31f351fbb9"
+  },
+  {
+    "path": "guangyang-map-config.js",
+    "bytes": 6485,
+    "sha256": "4110bd7ea7cc4d046d6a78109c7d77be89373d3311528cf5d369c2c7e2dfb4a3"
+  },
+  {
+    "path": "guangyang-scoring.js",
+    "bytes": 13361,
+    "sha256": "627b5a2b13855d92b6c85373137832883e72596c9542cbed97e6ebdd9b988c24"
+  },
+  {
+    "path": "index.html",
+    "bytes": 26365,
+    "sha256": "9807f0bb19ca757a58d8ba17f6430a11a6591567aaea935296248c238668f54e"
+  },
+  {
+    "path": "lane-follow.js",
+    "bytes": 15363,
+    "sha256": "2702ae3b06d383d9549731777d486e3524826435e167084f37f434adfc377bd9"
+  },
+  {
+    "path": "package.json",
+    "bytes": 792,
+    "sha256": "8c983a91b661ccf67b5cd1a2b65c32f2386ccc393e8fe80fd324353e072f8610"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5064,
+    "sha256": "b0b956cfbfe78a73e334cee367de6df176783345d1c9bc89c9bf1c7cc19cab55"
+  },
+  {
+    "path": "real-board.js",
+    "bytes": 8993,
+    "sha256": "73218df4754cb464349ec180c057707f2c449bfeb6e8b512de622dae8aff1cb7"
+  },
+  {
+    "path": "real-car.js",
+    "bytes": 22139,
+    "sha256": "d5ec6cf7c3395542ccfb8cb90162a8e9a66d5cca2fa835073178c5cbd2c78a63"
+  },
+  {
+    "path": "server.js",
+    "bytes": 5396,
+    "sha256": "7797e21b47f090532a32311744ccf986cc3033bca97648466d72d14dca885033"
+  },
+  {
+    "path": "simulation-clock.js",
+    "bytes": 1394,
+    "sha256": "721a5cbce7274209a8ada60af18b8de1d53d58a4d6712437766fee97cc37ef6c"
+  },
+  {
+    "path": "styles.css",
+    "bytes": 48116,
+    "sha256": "9f0d883304aaf3da202ef87317022f74091d16e8707418e7bb78e65728255343"
+  },
+  {
+    "path": "vision-pixel-core.js",
+    "bytes": 34948,
+    "sha256": "896a9f44bb913ce8fddac1526d28107c171d6ace8e00c29d58a50ac9a9931dee"
+  },
+  {
+    "path": "vision.js",
+    "bytes": 38419,
+    "sha256": "6360d6c50ca3f2056ce65026c0232dfecb38748cc67207a87c648af305aa307c"
+  },
+  {
+    "path": "assets/guangyang-island.png",
+    "bytes": 2170696,
+    "sha256": "616db4ef52772063f7223ff55bc40add5b36a482ad10f4a3eaddf63d4197c04d"
+  },
+  {
+    "path": "lane/src/branch.mjs",
+    "bytes": 4880,
+    "sha256": "ebeff7a336c03b19fe250be63b995a88c1bed4c74823ff7a707ab4f31501851d"
+  },
+  {
+    "path": "lane/src/camera_geometry.mjs",
+    "bytes": 393,
+    "sha256": "5a47c751733431ce9a6b2c3b5043dded30aed3cf60496ad0fd3d46a1412b9528"
+  },
+  {
+    "path": "lane/src/crossing_stop.mjs",
+    "bytes": 1046,
+    "sha256": "9c7fc7fded1e4dd469b465ffaf6b96d6fcb23eb7975c3c13172a04a64d0043fe"
+  },
+  {
+    "path": "lane/src/follow_config.mjs",
+    "bytes": 923,
+    "sha256": "c2221b780471861a66cd81d18bc338f9d0562a11347f26e1f20db577a250fc83"
+  },
+  {
+    "path": "lane/src/intersection.mjs",
+    "bytes": 8006,
+    "sha256": "2a13b940e2b95ef64f78631fc0d9337768009273a5fd0d593f3594f099c937d1"
+  },
+  {
+    "path": "lane/src/junction_follower.mjs",
+    "bytes": 13425,
+    "sha256": "bb5f2d38b090ac6c3a13d30f75b88b9e9c9bf296d015022c0d8139697078fdab"
+  },
+  {
+    "path": "lane/src/junction_policy.mjs",
+    "bytes": 6563,
+    "sha256": "6e7cb6b6504eae5556f5af940dcd94335aece28d8b44540eccf75472a28253d6"
+  },
+  {
+    "path": "lane/src/lane.mjs",
+    "bytes": 17720,
+    "sha256": "036291abde6dd6fc6eddb9ad00a4793de4cd8f13794fd1d7d054dc812bba61ca"
+  },
+  {
+    "path": "lane/src/runtime_config.mjs",
+    "bytes": 473,
+    "sha256": "781449b8e4b5da3ffbb5134a7d9d64e318de1b6620d729b5c8ee8ac66bae4ba2"
+  },
+  {
+    "path": "lane/src/worker.mjs",
+    "bytes": 3151,
+    "sha256": "a58cee246a90482ccc2e3eb298200ef78ca4eabdd15a4dac675fd69f01824000"
+  },
+  {
+    "path": "tests/local-only.test.js",
+    "bytes": 3477,
+    "sha256": "0c3799bd05dda3e8b2198747e49c4d158806493867828a0dc3a1a8be11765abf"
+  },
+  {
+    "path": "tests/real-car.test.js",
+    "bytes": 2925,
+    "sha256": "9a4349889d6e7269aa05eae344311ffa3b7cf8730c3da850f70ff29ff938ad97"
+  },
+  {
+    "path": "tools/browser-progress-test.cjs",
+    "bytes": 14391,
+    "sha256": "e32f321b3850bbb3515e5b15b2d6cc8ff2908aa458ef6893dfa784fb95d1501f"
+  },
+  {
+    "path": "tools/browser-real-car-test.cjs",
+    "bytes": 21038,
+    "sha256": "0ec516026a73b1a2ed7e42cea31232e32d2bad234aaf8160025d7b2b0fde454c"
+  },
+  {
+    "path": "vendor/blockly/blockly_compressed.js",
+    "bytes": 909535,
+    "sha256": "d14b75dc74c41de50536a6ca73dbe16299eace46ccfcff98a2e7f393a6a68bcc"
+  },
+  {
+    "path": "vendor/blockly/blocks_compressed.js",
+    "bytes": 101114,
+    "sha256": "5699a052900b511e7a8b31016cf8cc8f2bf10f974318f7fd49dd24c84b701502"
+  },
+  {
+    "path": "vendor/blockly/javascript_compressed.js",
+    "bytes": 64155,
+    "sha256": "7f4bb136aae437b9cee5e61fb46e88884861e1a7bb73294deb80cb5573e4070f"
+  },
+  {
+    "path": "vendor/blockly/msg/zh-hans.js",
+    "bytes": 33512,
+    "sha256": "c5b9c25d4122b866bb5085aa7f3d40007bf247611fae3145bb22ab8ab8bf4502"
+  },
+  {
+    "path": "vendor/licenses/Blockly-9.3.3-LICENSE.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "vendor/licenses/Lucide-0.468.0-LICENSE.txt",
+    "bytes": 880,
+    "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+  },
+  {
+    "path": "vendor/licenses/Three-0.160.0-LICENSE.txt",
+    "bytes": 1081,
+    "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+  },
+  {
+    "path": "vendor/lucide/lucide.min.js",
+    "bytes": 357796,
+    "sha256": "3411692820cb8d47543f69496aa25fd603a358f4498046f41c508a5a3342210e"
+  },
+  {
+    "path": "vendor/three/three.min.js",
+    "bytes": 669650,
+    "sha256": "564bbe5692367ec8c70d0fba6236337f428a83946baf5d6393d20cf7e9bf34d5"
+  },
+  {
+    "path": "vendor/vision/ort-wasm-simd-threaded.mjs",
+    "bytes": 20321,
+    "sha256": "c0bc2244e2c95fbf39a5eccb595bca31defb9eefdffa6f9ce0325a1c47524461"
+  },
+  {
+    "path": "vendor/vision/ort-wasm-simd-threaded.wasm",
+    "bytes": 11815498,
+    "sha256": "3260fcdb33b4fc4ec33e89caf392e13625823e01049d3bf32c38464f9dbfe14c"
+  },
+  {
+    "path": "vendor/vision/ort.min.js",
+    "bytes": 49926,
+    "sha256": "aec37bf5b223afd8ac358e6647369c724cc08727c258760bb88e4f6ce69ab68f"
+  },
+  {
+    "path": "vendor/vision/yolov8n-fp16.onnx",
+    "bytes": 6449663,
+    "sha256": "7dd102228ddd5504427bf1be92c3cb56770e45b72c7363501aa27276d40cd1c9"
+  }
+]

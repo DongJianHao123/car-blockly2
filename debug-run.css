@@ -1,0 +1,39 @@
+#debugSpeedButton span {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1600px) {
+  #pauseButton,
+  #stepButton,
+  #stopButton,
+  #resetButton {
+    width: 38px;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  #pauseButton span,
+  #stepButton span,
+  #stopButton span,
+  #resetButton span {
+    display: none;
+  }
+}
+
+@media (max-width: 1320px) {
+  .topbar {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .topbar-actions {
+    width: 100%;
+    flex: 1 1 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .account-actions {
+    margin-left: auto;
+  }
+}
